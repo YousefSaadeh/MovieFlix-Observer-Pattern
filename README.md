@@ -45,6 +45,7 @@ MovieFlix-Observer-Pattern/
 │   └── MovieFlix-Class-Diagram.dot
 └── docs/
     ├── MovieFlix-Lab-Report.md
+    ├── MovieFlix-Lab-Report.docx (included in the local submission ZIP)
     └── run-output.txt
 ```
 
