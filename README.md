@@ -2,9 +2,9 @@
 
 **Course:** Software Development and Documentation Lab  
 **Lab:** Software Design Patterns  
-**Student Name:** Yousef Saadeh  
+**Student Name:** Yousef Roshdy Yousef Yousef
 **GitHub:** [@YousefSaadeh](https://github.com/YousefSaadeh)  
-**Student ID:** Add your university ID before Moodle submission.
+**Student ID:** 202310741
 
 ## Problem
 MovieFlix supports Thriller, Horror, and Comedy. Each user can select one or more favorite genres and update preferences at any time. When a movie is uploaded, only users who currently follow its genre receive a notification with the movie name and genre.
@@ -64,4 +64,5 @@ The Java demo was compiled and executed. Its sample run confirms that Horror, Co
 Submit this public repository URL through Moodle:
 https://github.com/YousefSaadeh/MovieFlix-Observer-Pattern
 
-**Before submitting:** add your actual university ID above. It was not available in the supplied information, so it has not been guessed.
+**Student:** Yousef Roshdy Yousef Yousef  
+**University ID:** 202310741
