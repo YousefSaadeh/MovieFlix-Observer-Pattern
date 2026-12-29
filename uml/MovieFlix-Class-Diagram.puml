@@ -1,0 +1,32 @@
+@startuml
+title MovieFlix - Observer Design Pattern
+interface MovieObserver {
+  +onMovieUploaded(movie: Movie): void
+}
+class MoviePublisher {
+  -observers: Map<String, MovieObserver>
+  +subscribe(user: User): void
+  +unsubscribe(userId: String): void
+  +uploadMovie(movie: Movie): void
+}
+class User {
+  -id: String
+  -name: String
+  -favoriteGenres: EnumSet<Genre>
+  +updateFavoriteGenres(genres): void
+  +onMovieUploaded(movie: Movie): void
+}
+class Movie {
+  +name: String
+  +genre: Genre
+}
+enum Genre {
+  THRILLER
+  HORROR
+  COMEDY
+}
+MovieObserver <|.. User
+MoviePublisher "1" o-- "0..*" MovieObserver : notifies
+User ..> Movie : filters by genre
+Movie --> Genre
+@enduml
