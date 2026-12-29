@@ -6,31 +6,26 @@
 **GitHub:** [@YousefSaadeh](https://github.com/YousefSaadeh)  
 **Student ID:** Add your university ID before Moodle submission.
 
-## 1. Problem
+## Problem
+MovieFlix supports Thriller, Horror, and Comedy. Each user can select one or more favorite genres and update preferences at any time. When a movie is uploaded, only users who currently follow its genre receive a notification with the movie name and genre.
 
-MovieFlix supports Thriller, Horror, and Comedy. Each user can choose one or more favorite genres and update those preferences at any time. When a movie is uploaded, only users who currently follow its genre receive a notification containing the movie name and genre.
+## Design Pattern
+The solution uses the **Observer Design Pattern**:
+- `MoviePublisher` is the Subject. It manages subscribers and announces movie uploads.
+- `MovieObserver` defines the notification contract.
+- `User` is a Concrete Observer. It stores favorite genres and filters incoming movie events.
+- `Movie` and `Genre` represent uploaded movies and their genres.
 
-## 2. Design Pattern
+The publisher broadcasts an event without implementing user-specific filtering; each user checks their own current preferences.
 
-The solution uses the **Observer Design Pattern**.
+## Requirements
+1. Select one or more favorite genres.
+2. Update or clear favorite genres at any time.
+3. Subscribe to and unsubscribe from notifications.
+4. Notify only users whose current favorites include the uploaded movie's genre.
+5. Include movie name and genre in each notification.
 
-- `MoviePublisher` is the Subject. It manages subscribers and notifies them when a movie is uploaded.
-- `MovieObserver` defines the observer notification contract.
-- `User` is a Concrete Observer. It stores each user's favorite genres and filters incoming movie events.
-- `Movie` and `Genre` represent a movie and its genre.
-
-The publisher broadcasts the event without knowing each user's preferences. Each user decides whether the movie matches their current preferences.
-
-## 3. Requirements Covered
-
-1. Users can select favorite genres when created.
-2. Users can update or clear their favorite genres at any time.
-3. Users can subscribe to and unsubscribe from MovieFlix notifications.
-4. A movie upload notifies only users whose current favorites include that movie's genre.
-5. Every notification includes the movie name and genre.
-
-## 4. Project Structure
-
+## Project Structure
 ```text
 MovieFlix-Observer-Pattern/
 ├── README.md
@@ -45,35 +40,27 @@ MovieFlix-Observer-Pattern/
 │   ├── User.java
 │   └── MovieFlixDemo.java
 ├── uml/
-│   ├── MovieFlix-Class-Diagram.png
 │   ├── MovieFlix-Class-Diagram.svg
 │   ├── MovieFlix-Class-Diagram.puml
 │   └── MovieFlix-Class-Diagram.dot
 └── docs/
-    └── MovieFlix-Lab-Report.docx
+    ├── MovieFlix-Lab-Report.md
+    └── run-output.txt
 ```
 
-## 5. How to Run
+## Run
+Requirement: **JDK 17 or newer**. No external dependencies.
+- Windows: run `run.bat`.
+- macOS/Linux: run `chmod +x run.sh && ./run.sh`.
 
-**Requirement:** JDK 17 or newer.
+## UML
+View the [class diagram (SVG)](uml/MovieFlix-Class-Diagram.svg). The editable PlantUML source is also included.
 
-Windows: run `run.bat`.  
-macOS/Linux: run `chmod +x run.sh && ./run.sh`.
+## Verification
+The Java demo was compiled and executed. Its sample run confirms that Horror, Comedy, and Thriller uploads notify only users whose current favorite genres match each uploaded movie. Updated preferences are applied to later uploads.
 
-No external libraries are required.
-
-## 6. UML Diagram
-
-See [`uml/MovieFlix-Class-Diagram.png`](uml/MovieFlix-Class-Diagram.png). Editable PlantUML source is provided in the same folder.
-
-## 7. Verification
-
-The Java demo was compiled and executed. Its sample run confirms that Horror, Comedy, and Thriller uploads notify only the users subscribed to the corresponding genres, and that updated preferences apply to later uploads.
-
-## 8. Moodle Submission
-
-Submit this public repository URL through Moodle before the deadline:
-
+## Moodle Submission
+Submit this public repository URL through Moodle:
 https://github.com/YousefSaadeh/MovieFlix-Observer-Pattern
 
-**Before submitting:** add your actual university ID above. It was not present in the available information, so it has intentionally not been guessed.
+**Before submitting:** add your actual university ID above. It was not available in the supplied information, so it has not been guessed.
