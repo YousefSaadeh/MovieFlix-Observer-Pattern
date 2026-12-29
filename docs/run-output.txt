@@ -1,0 +1,13 @@
+--- Upload 1: Horror ---
+Notification for Ali: New movie 'The Silent House' was uploaded in Horror.
+Notification for Omar: New movie 'The Silent House' was uploaded in Horror.
+
+--- Upload 2: Comedy ---
+Notification for Sara: New movie 'Laugh Out Loud' was uploaded in Comedy.
+Notification for Omar: New movie 'Laugh Out Loud' was uploaded in Comedy.
+
+--- Upload 3: Thriller ---
+Notification for Ali: New movie 'Chasing Shadows' was uploaded in Thriller.
+Notification for Sara: New movie 'Chasing Shadows' was uploaded in Thriller.
+
+Active subscribers: 2
