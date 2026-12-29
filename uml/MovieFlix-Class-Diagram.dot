@@ -1,0 +1,13 @@
+digraph MovieFlix {
+  graph [rankdir=TB, bgcolor="white", fontname="Arial", label="MovieFlix - Observer Design Pattern", labelloc=t];
+  node [shape=record, style="rounded,filled", fillcolor="#F7F9FC", color="#34495E", fontname="Arial"];
+  MoviePublisher [label="{MoviePublisher|- observers: Map|+ subscribe()\l+ unsubscribe()\l+ uploadMovie()\l}"];
+  MovieObserver [label="{interface MovieObserver|+ onMovieUploaded(movie)\l}"];
+  User [label="{User|- id: String\l- name: String\l- favoriteGenres: EnumSet\l|+ updateFavoriteGenres()\l+ onMovieUploaded()\l}"];
+  Movie [label="{Movie|- name: String\l- genre: Genre\l}"];
+  Genre [label="{enum Genre|THRILLER\lHORROR\lCOMEDY\l}"];
+  MoviePublisher -> MovieObserver [label="notifies"];
+  User -> MovieObserver [arrowhead=empty, label="implements"];
+  User -> Movie [style=dashed, label="filters"];
+  Movie -> Genre;
+}
