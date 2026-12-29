@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
-<rect width="900" height="560" fill="#fff"/>
-<style>text{font-family:Arial,sans-serif;fill:#222} .box{fill:#f7f9fc;stroke:#34495e;stroke-width:2} .head{font-weight:bold;font-size:18px} .body{font-size:14px} .line{stroke:#34495e;stroke-width:2;fill:none}</style>
-<rect class="box" x="340" y="40" width="220" height="110" rx="8"/><text class="head" x="450" y="70" text-anchor="middle">MoviePublisher</text><text class="body" x="355" y="100">- observers: Map</text><text class="body" x="355" y="125">+ subscribe / unsubscribe</text><text class="body" x="355" y="143">+ uploadMovie(movie)</text>
-<rect class="box" x="60" y="260" width="220" height="100" rx="8"/><text class="head" x="170" y="290" text-anchor="middle">MovieObserver</text><text class="body" x="85" y="325">+ onMovieUploaded(movie)</text>
-<rect class="box" x="340" y="260" width="220" height="120" rx="8"/><text class="head" x="450" y="290" text-anchor="middle">User</text><text class="body" x="355" y="320">- favoriteGenres: EnumSet</text><text class="body" x="355" y="345">+ updateFavoriteGenres()</text><text class="body" x="355" y="365">+ onMovieUploaded()</text>
-<rect class="box" x="650" y="260" width="200" height="100" rx="8"/><text class="head" x="750" y="290" text-anchor="middle">Movie</text><text class="body" x="670" y="325">- name: String</text><text class="body" x="670" y="345">- genre: Genre</text>
-<path class="line" d="M450 150 L450 260 M280 310 L340 310 M560 320 L650 320"/>
-<text class="body" x="460" y="215">notifies</text><text class="body" x="290" y="300">implements</text><text class="body" x="595" y="300">uses</text>
-<text class="body" x="450" y="440" text-anchor="middle">Genre enum: THRILLER, HORROR, COMEDY</text><text class="body" x="450" y="480" text-anchor="middle">Only users whose favorites contain the uploaded genre receive a notification.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#202a35}.c{fill:#f4f7fb;stroke:#34495e;stroke-width:2}.h{font-size:19px;font-weight:bold}.b{font-size:14px}.l{stroke:#34495e;stroke-width:2;fill:none}</style>
+<rect class="c" x="330" y="35" width="240" height="125" rx="6"/><text class="h" x="450" y="65" text-anchor="middle">MoviePublisher</text><text class="b" x="350" y="96">- observers: Map</text><text class="b" x="350" y="120">+ subscribe(user)</text><text class="b" x="350" y="142">+ unsubscribe / uploadMovie</text>
+<rect class="c" x="55" y="260" width="250" height="90" rx="6"/><text class="h" x="180" y="291" text-anchor="middle">MovieObserver</text><text class="b" x="75" y="322">+ onMovieUploaded(movie)</text>
+<rect class="c" x="330" y="245" width="240" height="130" rx="6"/><text class="h" x="450" y="276" text-anchor="middle">User</text><text class="b" x="350" y="309">- favoriteGenres: EnumSet</text><text class="b" x="350" y="333">+ updateFavoriteGenres()</text><text class="b" x="350" y="357">+ onMovieUploaded()</text>
+<rect class="c" x="645" y="260" width="200" height="90" rx="6"/><text class="h" x="745" y="291" text-anchor="middle">Movie</text><text class="b" x="665" y="322">- name: String</text><text class="b" x="665" y="342">- genre: Genre</text>
+<path class="l" d="M450 160 V245 M305 305 H330 M570 310 H645"/><text class="b" x="460" y="210">notifies</text><text class="b" x="575" y="295">filters</text><text class="b" x="450" y="425" text-anchor="middle">Genre enum: THRILLER, HORROR, COMEDY</text>
 </svg>
